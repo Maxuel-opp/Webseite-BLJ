@@ -1,0 +1,202 @@
+body {
+    margin: 0;
+    text-align: center;
+    font-family: "Merriweather", serif;
+}
+
+.container {
+    display: grid;
+    background: #b6ff3b;
+    color: white;
+    margin: 0 auto;
+    max-width: 1000px;
+    min-height: 100vh;
+    grid-template-columns: auto 300px;
+    grid-template-rows: 100px auto 100px;
+    column-gap: 4px;
+    row-gap: 4px;
+    grid-template-areas:
+        "header header"
+        "main nav"
+        "footer footer";
+}
+
+.container > * {
+    background: #102137;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    grid-area: header;
+}
+
+header h1 a,
+header h1 a:visited {
+    text-decoration: none;
+    color: inherit;
+}
+
+main {
+    grid-area: main;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding: 24px;
+    gap: 24px;
+    text-align: left;
+}
+
+main article {
+    padding-bottom: 16px;
+    border-bottom: 1px solid #b6ff3b;
+    text-align: center;
+}
+
+
+
+main h3 a {
+    color: white;
+    text-decoration: none;
+}
+
+main h3 a:hover {
+    color: #b6ff3b;
+}
+
+.container > nav {
+    grid-area: nav;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.container > nav a {
+    display: block;
+    width: 70%;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border: 2px solid #b6ff3b;
+    border-radius: 6px;
+}
+
+.container > nav a:hover {
+    background: #b6ff3b;
+    color: #102137;
+}
+
+footer {
+    grid-area: footer;
+    flex-direction: column;
+    gap: 8px;
+}
+
+footer nav {
+    display: flex;
+    gap: 24px;
+}
+
+footer nav a {
+    color: white;
+    text-decoration: none;
+}
+
+footer nav a:hover {
+    color: #b6ff3b;
+}
+
+footer p {
+    margin: 0;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+    padding: 24px;
+    background: #17304d;
+    border: 2px solid #b6ff3b;
+    border-radius: 10px;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-size: 14px;
+    color: #b6ff3b;
+}
+
+input,
+select,
+textarea,
+button {
+    font-family: inherit;
+    font-size: 16px;
+    padding: 10px 12px;
+    border-radius: 6px;
+}
+
+input,
+select,
+textarea {
+    background: #102137;
+    color: white;
+    border: 2px solid #3a5272;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #b6ff3b;
+    box-shadow: 0 0 0 3px rgba(182, 255, 59, 0.25);
+}
+
+textarea {
+    resize: vertical;
+}
+
+form .checkbox {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+form .checkbox input {
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    accent-color: #b6ff3b;
+}
+
+form .checkbox label {
+    color: white;
+}
+
+button {
+    background: #b6ff3b;
+    color: #102137;
+    font-weight: 700;
+    border: 2px solid #b6ff3b;
+    cursor: pointer;
+}
+
+button:hover {
+    background: transparent;
+    color: #b6ff3b;
+}
+
+main a {
+    color: #b6ff3b;
+}
+
+/* Inhaltsbereich bis zum linken und rechten Fensterrand ausdehnen. */
+.container { width: 100%; max-width: none; margin: 0; }
+
+

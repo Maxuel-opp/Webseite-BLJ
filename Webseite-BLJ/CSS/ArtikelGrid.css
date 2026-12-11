@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    text-align: left;
+    font-family: "Merriweather", serif;
+}
+.container {
+    display: grid;
+    background: #b6ff3b;
+    color: white;
+    margin: 0 auto;
+    max-width: 1000px;
+    min-height: 100vh;
+
+    grid-template-columns: auto 100px;
+    grid-template-rows: 100px auto 100px;
+    column-gap: 4px;
+    row-gap: 4px;
+    grid-template-areas: 
+        "header navigation"
+        "main main"
+        "footer footer";
+}
+
+.container > * {
+    background: #102137;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    grid-area: header;
+}
+main {
+    grid-area: main;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    gap: 20px;
+    padding: 20px;
+}
+navigation {
+    grid-area: navigation;
+}
+footer {
+    grid-area: footer;
+}
+.news-artikel img 
+{
+    width: 400px;
+    height: auto;
+    display: block;
+    margin-right: 30%;
+    border-radius: 30px;
+    border: 1.5px solid #b6ff3b;
+    
+}
+.news-artikel a {
+    color: white;
+    text-decoration: none;
+}
+
+.news-artikel a:hover {
+    color: #b6ff3b;
+}
+
+/* NEWZ: gemeinsame Gestaltung für Rubriken und Artikel */
+.container > nav { grid-area: navigation; }
+
+.newz-category .container,
+.newz-detail .container {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(78px, auto) 1fr minmax(64px, auto);
+}
+
+.newz-category header, .newz-detail header { gap: .5rem; padding: 1rem; }
+.newz-category header a, .newz-detail header a {
+    color: #b6ff3b; font-weight: 700; text-decoration: none;
+}
+.newz-category nav, .newz-detail nav { padding: .8rem 1rem; gap: .7rem; flex-wrap: wrap; }
+.newz-category nav a, .newz-detail nav a { color: white; }
+.newz-category nav a[aria-current="page"] { color: #b6ff3b; }
+.newz-detail nav details { position: relative; z-index: 1; }
+.newz-detail nav summary { cursor: pointer; color: #b6ff3b; }
+.newz-menu-links {
+    position: absolute; right: 0; top: calc(100% + .65rem);
+    background: #102137; border: 1px solid #b6ff3b;
+    border-radius: 10px; min-width: 9rem; padding: .45rem;
+}
+.newz-menu-links a { display: block; padding: .45rem; }
+
+.newz-category main { align-items: stretch; align-content: flex-start; }
+.rubrik-titel { flex: 0 0 100%; margin: 0; }
+.newz-category .news-artikel { flex: 1 1 240px; max-width: 340px; min-width: 0; }
+.newz-category .news-artikel a { display: block; }
+.newz-category .news-artikel img {
+    width: 100%; aspect-ratio: 16 / 10; object-fit: cover;
+    margin: 0; border-radius: 20px; box-sizing: border-box;
+}
+.newz-category .news-artikel h2 { font-size: 1.1rem; line-height: 1.45; }
+
+.vollartikel { display: flow-root; width: 100%; box-sizing: border-box; text-align: left; }
+.vollartikel h1 { font-size: clamp(1.7rem, 4vw, 2.25rem); line-height: 1.2; color: white; }
+.vollartikel h2 { font-size: 1.4rem; color: #b6ff3b; }
+.vollartikel h4 { color: white; }
+.vollartikel img {
+    float: right; width: 350px; max-width: 45%; height: auto;
+    margin: 0 0 20px 25px; border-radius: 20px; border: 2px solid #b6ff3b;
+    box-sizing: border-box;
+}
+.vollartikel p { text-align: justify; font-size: 18px; line-height: 1.7; }
+.vollartikel a { color: #b6ff3b; }
+.vollartikel hr { clear: both; border: 0; border-top: 1px solid #b6ff3b; margin-block: 1.5rem; }
+.newz-category a:focus-visible, .newz-detail :is(a, summary):focus-visible {
+    outline: 2px solid #b6ff3b; outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    .newz-category .container {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas: "header" "navigation" "main" "footer";
+        grid-template-rows: auto auto 1fr auto;
+    }
+    .newz-category footer, .newz-detail footer { padding: 1rem; }
+    .vollartikel img { float: none; width: 100%; max-width: 100%; margin: 0 0 1rem; }
+    .vollartikel p { text-align: left; font-size: 16px; }
+}
+
+
+/* Inhaltsbereich bis zum linken und rechten Fensterrand ausdehnen. */
+.container { width: 100%; max-width: none; margin: 0; }
+
+

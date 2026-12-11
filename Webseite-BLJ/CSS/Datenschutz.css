@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Timmana&display=swap");
+
+:root {
+    --newz-navy: #102137;
+    --newz-lime: #b6ff3b;
+    --newz-white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    place-items: center;
+    background: var(--newz-navy);
+    color: var(--newz-white);
+    font-family: "Merriweather", serif;
+}
+
+a {
+    color: var(--newz-lime);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--newz-lime);
+    outline-offset: 4px;
+}
+
+.container {
+    width: min(100%, 900px);
+    overflow: hidden;
+    border: 3px solid var(--newz-lime);
+    background: var(--newz-navy);
+}
+
+header {
+    padding: 18px 28px 12px;
+    border-bottom: 2px solid var(--newz-lime);
+}
+
+header h1 {
+    margin: 0;
+    font-family: "Timmana", sans-serif;
+    font-size: 2rem;
+    letter-spacing: .08em;
+}
+
+header h1 a {
+    color: var(--newz-white);
+    text-decoration: none;
+}
+
+main {
+    padding: clamp(28px, 7vw, 64px);
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: var(--newz-lime);
+    font-family: "Timmana", sans-serif;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+main h2 {
+    margin: 0 0 20px;
+    font-family: "Timmana", sans-serif;
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    line-height: 1.15;
+}
+
+main > p:last-child {
+    max-width: 68ch;
+    margin-bottom: 0;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+footer {
+    padding: 18px 28px;
+    border-top: 1px solid var(--newz-lime);
+    text-align: right;
+}
+
+footer a {
+    font-size: .9rem;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 12px;
+    }
+
+    header,
+    footer {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+}
+
+
+
+/* Inhaltsbereich ohne feste Seitenbreite. */
+.container { width: 100%; max-width: none; margin: 0; }
+
+

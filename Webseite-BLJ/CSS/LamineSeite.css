@@ -1,0 +1,39 @@
+.vollartikel {
+    width: 52%;
+    max-width: none;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.vollartikel h1 {
+    font-size: 36px;
+}
+
+.vollartikel h4 {
+    color: darkblue
+}
+
+.vollartikel img {
+    float: right;
+    width: 350px;
+    height: auto;
+    margin: 0 0 20px 25px;
+    border-radius: 20px;
+    border: 2px solid darkblue;
+}
+
+.vollartikel p {
+    text-align: justify;
+    margin-right: 0;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.vollartikel a {
+    color: #b6ff3b;
+    text-decoration: none;
+}
+
+.vollartikel a:hover {
+    text-decoration: underline;
+}
