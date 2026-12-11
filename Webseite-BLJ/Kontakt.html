@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Timmana&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/CSS/HomepageGrid.css">
+    <title>Kontakt - NEWZ</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><a href="index.html">NEWZ</a></h1>
+        </header>
+
+        <nav>
+            <a href="fussball.html">Fussball</a>
+            <a href="motorsport.html">Motorsport</a>
+            <a href="weiteres.html">Weiteres</a>
+        </nav>
+
+        <main>
+            <h2>Kontakt</h2>
+            <form action="https://blj-ict-bz.ch/formlog/" method="post">
+                <div>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div>
+                    <label for="email">E-Mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div>
+                    <label for="thema">Thema</label>
+                    <select id="thema" name="thema">
+                        <option value="fussball">Fussball</option>
+                        <option value="motorsport">Motorsport</option>
+                        <option value="sonstiges">Sonstiges</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="nachricht">Nachricht</label>
+                    <textarea id="nachricht" name="nachricht" rows="5" required></textarea>
+                </div>
+
+                <div class="checkbox">
+                    <input type="checkbox" id="datenschutz" name="datenschutz" required>
+                    <label for="datenschutz">
+                        Ich akzeptiere die <a href="datenschutz.html">Datenschutzerklärung</a>
+                    </label>
+                </div>
+
+                <button type="submit">Absenden</button>
+            </form>
+        </main>
+
+        <footer>
+            <nav aria-label="Footer">
+                <a href="impressum.html">Impressum</a>
+                <a href="datenschutz.html">Datenschutz</a>
+                <a href="kontakt.html">Kontakt</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>
